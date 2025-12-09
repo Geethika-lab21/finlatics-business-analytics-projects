@@ -5,7 +5,6 @@
 This repository contains the four live projects completed as part of the **Finlatics Business Analytics Experience Program**.
 Each project focuses on solving a real-world business problem through **data analysis, visualization, forecasting, and predictive modeling** using tools such as **Power BI, Excel, and statistical techniques**.
 
----
 
 ## 📊 **Project 1 — Business Problem Understanding & Data Insights**
 
@@ -94,6 +93,6 @@ Feel free to reach out if you'd like to discuss any of these projects in detail:
 📧 [dv.phani.geethika@gmail.com](mailto:dv.phani.geethika@gmail.com)
 🔗 linkedin.com/in/phani-geethika-dv-891a2a284
 
----
+
 
 
