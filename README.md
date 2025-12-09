@@ -96,9 +96,4 @@ Feel free to reach out if you'd like to discuss any of these projects in detail:
 
 ---
 
-If you'd like, I can also:
-✅ Generate a **better folder structure**
-✅ Add **preview images** of your dashboards & Excel sheets
-✅ Write a **GitHub description** and repository tags
 
-Just tell me!
